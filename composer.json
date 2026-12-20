@@ -16,19 +16,15 @@
             "role": "lead"
         }
     ],
-    "time": "2021-03-20",
-    "repositories": [
-        {
-            "type": "composer",
-            "url": "https://horde-satis.maintaina.com/"
-        }
-    ],
+    "time": "2026-12-19",
+    "repositories": [],
     "require": {
+        "horde/horde-installer-plugin": "^3 || ^2",
         "php": "^8",
         "horde/base": "^6",
-        "horde/horde": "^6",
-        "horde/horde-installer-plugin": "*"
+        "horde/horde": "^6"
     },
+    "require-dev": {},
     "suggest": {},
     "autoload": {
         "classmap": [
@@ -36,6 +32,25 @@
         ],
         "psr-4": {
             "Horde\\Folks\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Horde\\Folks\\Test\\": "test/"
+        }
+    },
+    "bin": [
+        "bin/folks-mail",
+        "bin/folks-mail-filter"
+    ],
+    "config": {
+        "allow-plugins": {
+            "horde/horde-installer-plugin": true
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-FRAMEWORK_6_1": "1.x-dev"
         }
     }
 }
